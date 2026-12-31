@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+*_test.go
+Dockerfile
+.dockerignore
+nawwa-k8s

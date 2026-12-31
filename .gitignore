@@ -1,0 +1,24 @@
+# Go build & test artifacts
+/nawwa-k8s
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# Local environment & secrets
+.env
+.env.*
+*.local
+
+# OS & editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Logs & temp files
+*.log
+/tmp/
